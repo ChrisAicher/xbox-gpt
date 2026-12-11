@@ -1,5 +1,11 @@
 # XboxGPT History
 
+> **Project discontinued – December 2026**
+>
+> ChatGPT's native conversation history is now working again in Microsoft Edge on Xbox, making this workaround obsolete.
+>
+> This repository is preserved for historical and educational purposes. No further development is planned.
+
 Restore recent ChatGPT conversations in Microsoft Edge on Xbox with a single JavaScript bookmarklet. No extensions, developer mode, external libraries or proxy server required.
 
 ## Installation
